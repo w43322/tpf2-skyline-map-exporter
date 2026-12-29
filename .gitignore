@@ -1,0 +1,7 @@
+# Exported map files stay local
+map_exports/*.tpf2map
+map_exports/*.tpf2map.gz
+map_exports/*.json
+map_exports/*.svg
+.DS_Store
+Thumbs.db
